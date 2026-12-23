@@ -26,7 +26,7 @@ numerical methods written from scratch, and simulations that run themselves.
 
 | Project | In short | Tools |
 |---|---|---|
-| [Shape optimization of supersonic two-phase stator blades](https://giuliolasala.github.io/projects/thesis-supersonic-stator/) | MSc thesis: automated Fluent pipeline, GPR surrogates and Bayesian optimization, −15.7% loss factor | ANSYS Fluent, Python |
+| [Shape optimization of supersonic two-phase stator blades](https://giuliolasala.github.io/projects/thesis-supersonic-stator/) | MSc thesis: automated Fluent pipeline, GPR surrogates and Bayesian optimization, −15.7% loss factor · [full thesis](https://webthesis.biblio.polito.it/43805/) | ANSYS Fluent, Python |
 | [2D Navier–Stokes finite-volume solver](https://giuliolasala.github.io/projects/fv-navier-stokes-solver/) | Incompressible lid-driven cavity written from scratch, second-order verified and validated at Re = 1000 · [code](https://github.com/giuliolasala/giuliolasala.github.io/tree/main/projects/fv-navier-stokes-solver/code) | MATLAB |
 | [Lagrangian spray: Sandia Spray A](https://giuliolasala.github.io/projects/sandia-spray-a/) | Non-reacting and reacting n-dodecane spray, validated against experimental penetration data | STAR-CCM+ |
 
